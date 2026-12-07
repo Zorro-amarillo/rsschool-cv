@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV - Yana Malakhova - Front-end Developer</title>
+  <title>CV - Yana Malakhova - Frontend Developer</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="assets/img/favicon.ico">
 </head>
@@ -35,7 +35,8 @@
       <section class="section-main" id="profile">
         <div class="profile-text">
           <h1 class="section-title h1">Yana Malakhova</h1>
-          <h3 class="h3">Junior Front-end Developer</h3>
+          <h3 class="h3">Frontend Developer</h3>
+          <h4 class="h4">Angular · TypeScript · Node.js</h4>
         </div>
         <div class="img-container">
           <img src="main_photo.jpg" alt="Yana Malakhova" class="profile-img" height="200">
@@ -79,7 +80,8 @@
               <svg class="icon icon_discord">
                 <use xlink:href="assets/svg/sprite.svg#discord_icon"></use>
               </svg>
-              <b>Discord: </b>Yana Malakhova (@zorro-amarillo)
+              <b>Discord: </b>
+              <a class="link contacts__link" href="https://discord.com/users/913856532976906271">Yana Malakhova</a>
             </li>
             <li class="section__item">
               <a href="https://t.me/e_n8t" class="contacts__link_icon" aria-label="telegram">
@@ -107,7 +109,7 @@
           </div>
           <div class="text">
             <p>
-              A highly organized, self-motivated Front-end Developer seeking an entry-level position to use my
+              A highly organized, self-motivated Frontend Developer seeking an entry-level position to use my
               technical skills in coding and troubleshooting complex problems. I have over 4 years of
               experience in website editing, therefore a significant part of my professional life has been
               dedicated to working with code and content management systems.
@@ -169,99 +171,148 @@
         </section>
 
         <section class="section_white-bg" id="projects">
-          <div>
-            <h2 class="section-title">Projects</h2>
-          </div>
-          <div class="projects">
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">jumo.by (updating)</div>
+          <h2 class="section-title">Projects</h2>
+          <div class="projects__list">
+            <h3 class="projects__heading">Angular / TypeScript</h3>
+            <ul class="section__list projects__list">
+              <li class="section__item list-item_highlight">
+                <h4 class="projects__item_title">Shopfront (team project)</h4>
+                <p>Angular e-commerce SPA with CommerceTools.</p>
+                <p><strong>Contributions:</strong> Homepage, catalog, product details, fuzzy search, sorting, filtering, pagination, cart logic.</p>
+                <p><strong>Stack:</strong> Angular 20+, TypeScript, RxJS, CommerceTools API.</p>
+                <a class="link" href="https://github.com/Zorro-amarillo/shopfront-angular" target="_blank">GitHub repository</a>
+              </li>
+              <li class="section__item list-item_highlight">
+                <h4 class="projects__item_title">Film Collection</h4>
+                <p>Angular SPA</p>
+                <p><strong>Features:</strong> Standalone components, routing, directives, pipes, signals.</p>
+                <p><strong>Stack:</strong> Angular 20+, TypeScript.</p>
+                <a class="link" href="https://github.com/Zorro-amarillo/angular-film-collection" target="_blank">GitHub repository</a>
+              </li>
+              <li class="section__item list-item_highlight">
+                <h4 class="projects__item_title">E-commerce Application (team project)</h4>
+                <p>E-commerce SPA built with TypeScript & CommerceTools.</p>
+                <p><strong>Contributions:</strong> Registration, user addresses, homepage and cart features.</p>
+                <p><strong>Stack:</strong> TypeScript, UIkit, CommerceTools API.</p>
+                <a class="link" href="https://github.com/Zorro-amarillo/eCommerce-Application" target="_blank">GitHub repository</a>
+              </li>
+            </ul>
+
+            <h3 class="projects__heading">Node.js / Backend</h3>
+            <ul class="section__list projects__list">
+              <li class="section__item list-item_highlight">
+                <h4 class="projects__item_title">Home Library Service - REST API</h4>
+                <p>REST API for a personal music library (users, artists, albums, tracks, favorites).</p>
+                <p><strong>Features:</strong> CRUD for 5 entities with entity relations and cleanup on deletion; validation and HTTP status codes; Swagger/OpenAPI docs. Docker (dev/prod, multi-container, volumes, auto-restart); PostgreSQL + Prisma with migrations and cascade deletion; JWT auth (signup, login, refresh, guard); custom logging service with interceptor.</p>
+                <p><strong>Stack:</strong> Node.js, TypeScript, Nest.js, PostgreSQL, Prisma, Docker, JWT, Swagger.</p>
+                <a class="link" href="https://github.com/Zorro-amarillo/nodejs2025Q2-service" target="_blank">GitHub repository</a>
+              </li>
+              <li class="section__item list-item_highlight">
+                <h4 class="projects__item_title">GraphQL Service</h4>
+                <p>GraphQL API built on top of a REST service (Fastify + Prisma).</p>
+                <p><strong>Features:</strong> GraphQL schema (queries and mutations for users, posts, profiles); query depth limiting with graphql-depth-limit.</p>
+                <p><strong>Stack:</strong> Node.js, TypeScript, GraphQL, Fastify, Prisma.</p>
+                <a class="link" href="https://github.com/Zorro-amarillo/rsschool-nodejs-task-graphql" target="_blank">GitHub repository</a>
+              </li>
+            </ul>
+
+            <h3 class="projects__heading">Frontend (JavaScript, React)</h3>
+            <div class="projects">
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">jumo.by</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Pokemon Search - React SPA</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Nonograms</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Simon says</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Christmas shop</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">js30-random-game</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">js30-audio-player</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">cssMemeSlider</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Hangman</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Coffee House</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Shelter</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Image Gallery</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Eco-Sounds</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Portfolio</div>
+                </div>
+              </div>
+
+              <div class="projects__item">
+                <div class="projects__card">
+                  <div class="projects__title">Travel</div>
+                </div>
               </div>
             </div>
 
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Pokemon Search</div>
-              </div>
+            <div class="projects__footer">
+              <p><strong>More projects on <a class="link" href="https://github.com/Zorro-amarillo" target="_blank">GitHub</a></strong></p>
             </div>
 
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Nonograms</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Simon says</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Christmas shop</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">js30-random-game</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">js30-audio-player</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">cssMemeSlider</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Hangman</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Coffee House</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Shelter</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Image Gallery</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Eco-Sounds</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Portfolio</div>
-              </div>
-            </div>
-
-            <div class="projects__item">
-              <div class="projects__card">
-                <div class="projects__title">Travel</div>
-              </div>
-            </div>
           </div>
         </section>
 
@@ -289,23 +340,27 @@
           </div>
           <h3>Completed</h3>
           <ul class="section__list courses__list">
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
+              2026 - <a href="https://rs.school/courses/angular" class="link" aria-label="RSSchool">Angular</a> course
+              at the Rolling Scopes School <a class="link" href="assets/pdf/Certificate_Angular_2026.pdf">(certificate)</a>
+            </li>
+            <li class="section__item list-item_highlight">
               2025 - <a href="https://rs.school/courses/nodejs" class="link" aria-label="RSSchool">Node.js</a> course
               at the Rolling Scopes School <a class="link" href="assets/pdf/Certificate_NodeJS.pdf">(certificate)</a>
             </li>
-            <li class="section__item clickable-item">
-              2025 - <a href="https://rs.school/courses/javascript" class="link" aria-label="RSSchool">JavaScript/Front-end</a> course
+            <li class="section__item list-item_highlight">
+              2025 - <a href="https://rs.school/courses/javascript" class="link" aria-label="RSSchool">JavaScript/Frontend</a> course
               at the Rolling Scopes School <a class="link" href="assets/pdf/Certificate_FE_2025.pdf">(certificate)</a>
             </li>
-            <li class="section__item clickable-item">
-              2024 - <a href="https://rs.school/courses/javascript-preschool-ru" class="link" aria-label="RSSchool">JavaScript/Front-end Pre-school</a> course
+            <li class="section__item list-item_highlight">
+              2024 - <a href="https://rs.school/courses/javascript-preschool-ru" class="link" aria-label="RSSchool">JavaScript/Frontend Pre-school</a> course
               at the Rolling Scopes School <a class="link" href="assets/pdf/Certificate_RSS_Pre-School_2024.pdf">(certificate)</a>
             </li>
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
               2022 - <a href="https://www.udemy.com/course/webdeveloper/" class="link" aria-label="RSSchool">Web Developer</a> course
               by Ivan Petrichenko <a class="link" href="assets/pdf/certificate-petrichenko-web-developer-2022.pdf">(certificate)</a>
             </li>
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
               2022 - <a href="https://ru.code-basics.com/languages/html" class="link" aria-label="Code-Basics">HTML</a>,<a
                 href="https://code-basics.com/languages/css" class="link" aria-label="Code-Basics">CSS</a> and <a href="https://ru.code-basics.com/languages/javascript" class="link" aria-label="JS">JavaScript</a> Basics, Code
               Basics
@@ -314,15 +369,11 @@
 
           <h3>In progress</h3>
           <ul class="section__list courses__list">
-            <li class="section__item clickable-item">
-              2026 - <a href="https://rs.school/courses/angular" class="link" aria-label="RSSchool">Angular</a> course
-              at the Rolling Scopes School
-            </li>
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
               2026 - <a href="https://www.udemy.com/course/the-complete-guide-to-angular-2/" class="link" aria-label="RSSchool">Angular - The Complete Guide</a> course
               by Maximilian Schwarzmüller
             </li>
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
               2025 - <a href="https://www.udemy.com/course/javascript_full/" class="link" aria-label="RSSchool">JavaScript + React</a> course
               by Ivan Petrichenko
             </li>
@@ -330,7 +381,7 @@
 
           <h3>Partially completed</h3>
           <ul class="section__list courses__list">
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
               2025 - <a href="https://rs.school/courses/reactjs" class="link" aria-label="RSSchool">React</a> course
               at the Rolling Scopes School
             </li>
@@ -356,7 +407,7 @@
             <h2 class="section-title">Languages</h2>
           </div>
           <ul class="section__list languages__list">
-            <li class="section__item clickable-item">
+            <li class="section__item list-item_highlight">
               <span><b>English</b></span> - <a class="link" href="assets/pdf/EF_SET_Certificate_2022.pdf">Advanced</a><br>
               (according to the <a href="https://www.efset.org/" title="www.efset.org" class="link" aria-label="EF Test">EF Standard English Test</a>)
             </li>
