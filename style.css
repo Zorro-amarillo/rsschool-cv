@@ -199,11 +199,29 @@ html {
     gap: 20px;
     width: calc(100vw - 100px - 17px);
     max-width: calc(1440px - 100px - 17px);
+    padding-bottom: 30px;
     margin: 0 auto;
+}
+
+.projects__list {
+    font-size: 18px;
+}
+
+.projects__heading {
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.projects__heading:first-child {
+    margin-top: 0;
 }
 
 .projects__item {
     width: 100%;
+}
+
+.projects__item_title {
+    margin: 12px 0;
 }
 
 .projects__card {
@@ -273,7 +291,8 @@ html {
     transition: .3s;
 }
 
-.experience__list .section__item::before {
+.experience__list .section__item::before,
+.projects__list .section__item::before {
     background: #F0D9DA;
 }
 
@@ -304,9 +323,22 @@ html {
     background: #C8D9EB;
 }
 
-.clickable-item:hover::before {
+.list-item_highlight:hover::before {
     transform: rotate(45deg);
     background: #8eb1d6;
+}
+
+.projects__list .list-item_highlight:hover::before {
+    background: #d49396;
+}
+
+.projects__footer {
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.projects__footer .link {
+    font-size: 20px;
 }
 
 .text {
@@ -327,6 +359,11 @@ html {
 
 .h3 {
     font-size: 30px;
+}
+
+.h4 {
+    font-size: 20px;
+    margin: 0;
 }
 
 .icon {
